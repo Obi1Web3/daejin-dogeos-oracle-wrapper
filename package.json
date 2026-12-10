@@ -1,0 +1,17 @@
+﻿{
+  "name": "daejin-dogeos-oracle-wrapper",
+  "version": "1.0.0",
+  "description": "DogeOS SDK & EVM market verification wrapper for Daejin prediction markets",
+  "main": "dist/dogeos-market-tracker.js",
+  "scripts": {
+    "build": "tsc",
+    "verify": "npx tsx src/dogeos-market-tracker.ts"
+  },
+  "dependencies": {
+    "ethers": "^6.13.4"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

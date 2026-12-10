@@ -1,0 +1,28 @@
+﻿name: Sync Daejin Wallet Activity
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+      - name: Run Multi-Wallet Activity Logger
+        env:
+          EXPLORER_API_URL: ${{ vars.EXPLORER_API_URL }}
+        run: python scripts/log_activity.py
+      - name: Commit & Push Ledger
+        run: |
+          git config user.name "Obi1Web3"
+          git config user.email "obiwan.john.kennedy@gmail.com"
+          git add README.md
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: sync multi-wallet daejin ledger" && git push)
