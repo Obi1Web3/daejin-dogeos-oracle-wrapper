@@ -1,4 +1,4 @@
-﻿import { JsonRpcProvider, formatEther } from "ethers";
+import { JsonRpcProvider, formatEther } from "ethers";
 
 export interface DogeOSConfig {
   rpcUrl: string;
@@ -16,7 +16,7 @@ const DEFAULT_CONFIG: DogeOSConfig = {
 
 const TRACKED_WALLETS = [
   "0x49c6947a73ec61e787138fa4c40bf2d6a103992f",
-  "0x44a5F86d3d7117702dc3161FcdCbDccEEe3816E1",
+  "0xC5C9680f24a7eC3E013B0918438338e29A67cF20",
 ];
 
 export class DogeOSMarketClient {

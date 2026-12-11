@@ -1,10 +1,10 @@
-﻿import os
+import os
 import requests
 from datetime import datetime, timezone
 
 WALLETS = {
     "0x49c6947a73ec61e787138fa4c40bf2d6a103992f": "Primary (0x49c6...992f)",
-    "0x44a5F86d3d7117702dc3161FcdCbDccEEe3816E1": "Creator (0x44a5...16E1)",
+    "0xC5C9680f24a7eC3E013B0918438338e29A67cF20": "Creator (0x44a5...16E1)",
 }
 
 EXPLORER_API = os.getenv("EXPLORER_API_URL", "https://dogeos.com")
