@@ -1,12 +1,12 @@
 ﻿<div align="center">
 
-[![Typing SVG](https://demolab.com)](https://git.io)
+[![Typing SVG](https://https://demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=F7931A&center=true&vCenter=true&width=780&lines=Daejin+%26+DogeOS+Multi-Wallet+Telemetry;Oracle-Anchored+Prediction+Market+Ledger;Built+by+%40Obi1Web3)](https://github.com/Obi1Web3/daejin-dogeos-oracle-wrapper)
 
-[![DogeOS Chikyū Testnet](https://shields.io)](https://dogeos.com)
-[![BNB Smart Chain](https://shields.io)](https://bscscan.com)
-[![TypeScript](https://shields.io)](https://typescriptlang.org)
-[![Python](https://shields.io)](https://python.org)
-[![Daejin Creator](https://shields.io)](https://daejin.xyz)
+[![DogeOS Chikyū Testnet](https://shields.io/DogeOS-Chiky%C5%AB_Testnet-F7931A?style=for-the-badge&logo=dogecoin&logoColor=white)](https://dogeos.com)
+[![BNB Smart Chain](https://shields.io/BNB_Smart_Chain-Live-F0B90B?style=for-the-badge&logo=binance&logoColor=black)](https://bscscan.com/0xC5C9680f24a7eC3E013B0918438338e29A67cF20)
+[![TypeScript](https://shields.io/TypeScript-5.x-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/Obi1Web3/daejin-dogeos-oracle-wrapper)
+[![Python](https://shields.io/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/Obi1Web3/daejin-dogeos-oracle-wrapper)
+[![Daejin Creator](https://shields.io/Daejin-%40obi1web3-E11D48?style=for-the-badge)](https://daejin.xyz)
 
 *Transparent, automated multi-wallet telemetry and oracle-anchored prediction market verification for the DogeOS & Daejin ecosystem.*
 
@@ -18,9 +18,9 @@
 
 | Asset / Role | Identifier / Endpoint | Direct Link |
 | :--- | :--- | :--- |
-| **Creator Profile** | `@obi1web3` | [View Verified Creator Hub](https://daejin.xyz) |
-| **Daejin / DogeOS Wallet** | `0xC5C9680f24a7eC3E013B0918438338e29A67cF20` | [BscScan Explorer](https://bscscan.com) |
-| **Treasury EVM Wallet** | `0x49c6947a73eC61E787138Fa4C40Bf2D6a103992f` | [BscScan Explorer](https://bscscan.com) |
+| **Creator Profile** | `@obi1web3` | [View Creator Hub](https://daejin.xyz) |
+| **Daejin / DogeOS Wallet** | `0xC5C9680f24a7eC3E013B0918438338e29A67cF20` | [BscScan Explorer](https://bscscan.com/0xC5C9680f24a7eC3E013B0918438338e29A67cF20) |
+| **Treasury EVM Wallet** | `0x49c6947a73eC61E787138Fa4C40Bf2D6a103992f` | [BscScan Explorer](https://bscscan.com/0x49c6947a73eC61E787138Fa4C40Bf2D6a103992f) |
 | **Live Market #1** | `BTC/USDT > $100,000 (Dec 18, 2026 00:00 UTC)` | [Trade on Daejin](https://daejin.xyz) |
 
 ---
@@ -28,14 +28,14 @@
 ##  Automated Multi-Wallet Telemetry Ledger
 
 **Builder:** `@Obi1Web3` | **Tracked Wallets:** `0x49c6...992f`, `0xC5C9...cF20`  
-**Last Synced:** 2026-12-11 01:35 UTC | **Total Tracked Txs:** 7
+**Last Synced:** 2026-12-11 01:47 UTC | **Total Tracked Txs:** 7
 
 | Timestamp (UTC) | Wallet | Tx Hash / Nonce | To / Network | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| 2026-12-11 01:35 UTC | `Primary` (`0x49c6...992f`) | N/A | DogeOS_Testnet | Error |
-| 2026-12-11 01:35 UTC | `Primary` (`0x49c6...992f`) | Nonce: `2` | BNB_Smart_Chain (`0.00275 BNB`) | Active |
-| 2026-12-11 01:35 UTC | `Daejin_DogeOS` (`0xC5C9...cF20`) | N/A | DogeOS_Testnet | Error |
-| 2026-12-11 01:35 UTC | `Daejin_DogeOS` (`0xC5C9...cF20`) | Nonce: `5` | BNB_Smart_Chain (`0.00011 BNB`) | Active |
+| 2026-12-11 01:47 UTC | `Primary` (`0x49c6...992f`) | N/A | DogeOS_Testnet | Error |
+| 2026-12-11 01:47 UTC | `Primary` (`0x49c6...992f`) | Nonce: `2` | BNB_Smart_Chain (`0.00275 BNB`) | Active |
+| 2026-12-11 01:47 UTC | `Daejin_DogeOS` (`0xC5C9...cF20`) | N/A | DogeOS_Testnet | Error |
+| 2026-12-11 01:47 UTC | `Daejin_DogeOS` (`0xC5C9...cF20`) | Nonce: `5` | BNB_Smart_Chain (`0.00011 BNB`) | Active |
 
 ##  Repository Architecture
 

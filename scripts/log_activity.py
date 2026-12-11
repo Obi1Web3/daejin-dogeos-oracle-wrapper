@@ -78,3 +78,4 @@ if __name__ == "__main__":
     ts, total, table_rows = fetch_wallet_metrics()
     update_readme(ts, total, table_rows)
     print(f"[OK] Synced {len(table_rows)} network rows at {ts} (Total Nonces: {total})")
+
