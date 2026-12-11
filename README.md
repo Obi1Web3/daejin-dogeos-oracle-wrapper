@@ -6,10 +6,10 @@
 
 | Timestamp (UTC) | Wallet | Tx Hash / Nonce | To / Network | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| 2026-12-11 01:29 UTC | `Primary` (`0x49c6...992f`) | N/A | DogeOS_Testnet | Error |
-| 2026-12-11 01:29 UTC | `Primary` (`0x49c6...992f`) | N/A | BNB_Smart_Chain | Error |
-| 2026-12-11 01:29 UTC | `Daejin_DogeOS` (`0xC5C9...cF20`) | N/A | DogeOS_Testnet | Error |
-| 2026-12-11 01:29 UTC | `Daejin_DogeOS` (`0xC5C9...cF20`) | N/A | BNB_Smart_Chain | Error |
+| 2026-12-11 01:32 UTC | `Primary` (`0x49c6...992f`) | N/A | DogeOS_Testnet | Error |
+| 2026-12-11 01:32 UTC | `Primary` (`0x49c6...992f`) | Nonce: `2` | BNB_Smart_Chain (`0.00275 BNB`) | Active |
+| 2026-12-11 01:32 UTC | `Daejin_DogeOS` (`0xC5C9...cF20`) | N/A | DogeOS_Testnet | Error |
+| 2026-12-11 01:32 UTC | `Daejin_DogeOS` (`0xC5C9...cF20`) | Nonce: `5` | BNB_Smart_Chain (`0.00011 BNB`) | Active |
 
 ## Live Campaign & Oracle-Anchored Markets
 - **Creator Profile:** [@obi1web3 on Daejin](https://daejin.xyz)
