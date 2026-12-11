@@ -6,3 +6,8 @@
 
 | Timestamp (UTC) | Wallet | Tx Hash | To / Contract | Status |
 | :--- | :--- | :--- | :--- | :--- |
+
+## Live Campaign & Oracle-Anchored Markets
+- **Creator Profile:** [@obi1web3 on Daejin](https://daejin.xyz)
+- **Active DogeOS Embedded Wallet:** `0xC5C9680f24a7eC3E013B0918438338e29A67cF20`
+- **Live Market #1 (BTC/USDT Dec 18, 2026):** [Will Bitcoin (BTC/USDT) close above $100,000 on Binance at 00:00 UTC on December 18, 2026?](https://www.daejin.xyz/prediction/6b1b44dc5c8b69674b473315)
