@@ -1,11 +1,15 @@
 # Daejin & DogeOS Multi-Wallet Market Ledger
 ![DogeOS](https://shields.io) ![TypeScript](https://shields.io) ![Python](https://shields.io)
 
-**Builder:** `@Obi1Web3` | **Tracked Wallets:** `0x49c6...992f`, `0x44a5...16E1`  
+**Builder:** `@Obi1Web3` | **Tracked Wallets:** `0x49c6...992f`, `0xC5C9...cF20`  
 **Last Synced:** `2026-12-10 23:16 UTC` | **Total Tracked Txs:** `0`
 
-| Timestamp (UTC) | Wallet | Tx Hash | To / Contract | Status |
+| Timestamp (UTC) | Wallet | Tx Hash / Nonce | To / Network | Status |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-11 01:29 UTC | `Primary` (`0x49c6...992f`) | N/A | DogeOS_Testnet | Error |
+| 2026-12-11 01:29 UTC | `Primary` (`0x49c6...992f`) | N/A | BNB_Smart_Chain | Error |
+| 2026-12-11 01:29 UTC | `Daejin_DogeOS` (`0xC5C9...cF20`) | N/A | DogeOS_Testnet | Error |
+| 2026-12-11 01:29 UTC | `Daejin_DogeOS` (`0xC5C9...cF20`) | N/A | BNB_Smart_Chain | Error |
 
 ## Live Campaign & Oracle-Anchored Markets
 - **Creator Profile:** [@obi1web3 on Daejin](https://daejin.xyz)
