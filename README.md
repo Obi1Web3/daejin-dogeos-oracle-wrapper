@@ -28,14 +28,14 @@
 ##  Automated Multi-Wallet Telemetry Ledger
 
 **Builder:** `@Obi1Web3` | **Tracked Wallets:** `0x49c6...992f`, `0xC5C9...cF20`  
-**Last Synced:** 2026-12-12 14:11 UTC | **Total Tracked Txs:** 7
+**Last Synced:** 2026-12-12 02:16 UTC | **Total Tracked Txs:** 7
 
 | Timestamp (UTC) | Wallet | Tx Hash / Nonce | To / Network | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| 2026-12-12 14:11 UTC | `Primary` (`0x49c6...992f`) | N/A | DogeOS_Testnet | Error |
-| 2026-12-12 14:11 UTC | `Primary` (`0x49c6...992f`) | Nonce: `2` | BNB_Smart_Chain (`0.00275 BNB`) | Active |
-| 2026-12-12 14:11 UTC | `Daejin_DogeOS` (`0xC5C9...cF20`) | N/A | DogeOS_Testnet | Error |
-| 2026-12-12 14:11 UTC | `Daejin_DogeOS` (`0xC5C9...cF20`) | Nonce: `5` | BNB_Smart_Chain (`0.00011 BNB`) | Active |
+| 2026-12-12 02:16 UTC | `Primary` (`0x49c6...992f`) | N/A | DogeOS_Testnet | Error |
+| 2026-12-12 02:16 UTC | `Primary` (`0x49c6...992f`) | Nonce: `2` | BNB_Smart_Chain (`0.00275 BNB`) | Active |
+| 2026-12-12 02:16 UTC | `Daejin_DogeOS` (`0xC5C9...cF20`) | N/A | DogeOS_Testnet | Error |
+| 2026-12-12 02:16 UTC | `Daejin_DogeOS` (`0xC5C9...cF20`) | Nonce: `5` | BNB_Smart_Chain (`0.00011 BNB`) | Active |
 
 ##  Repository Architecture
 
@@ -74,3 +74,7 @@ npm run build
 <div align="center">
   <sub>Built with precision by <a href="https://x.com/Obi1Web3">@Obi1Web3</a>  Anchored on <a href="https://www.daejin.xyz/creators/obi1web3">Daejin</a> & <a href="https://www.dogeos.com">DogeOS</a></sub>
 </div>
+
+## Demo Video
+- **Live Walkthrough:** https://youtu.be/ktpg7-WfPhY
+
