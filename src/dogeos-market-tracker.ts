@@ -8,7 +8,7 @@ export interface DogeOSConfig {
 }
 
 const DEFAULT_CONFIG: DogeOSConfig = {
-  rpcUrl: process.env.DOGEOS_RPC_URL || "https://dogeos.com",
+  rpcUrl: process.env.DOGEOS_RPC_URL || "https://rpc.testnet.dogeos.com",
   chainId: Number(process.env.DOGEOS_CHAIN_ID || 221122),
   projectName: "Daejin Oracle & Market Guard",
   builderHandle: "Obi1Web3",
